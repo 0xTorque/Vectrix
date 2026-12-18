@@ -1,21 +1,61 @@
-MIT License
+# VECTRIX — PROPRIETARY SOFTWARE LICENSE
 
-Copyright (c) 2026 0xTorque - Aryan Kumbhare
+**Copyright © 2026 Aryan Kumbhare. All Rights Reserved.**
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Vectrix — Automotive Cybersecurity Monitoring & Engineering Evidence Tool.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+## 1. Ownership
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+All original source code, software architecture, documentation, project-specific detection logic, and associated materials developed for Vectrix are the intellectual property of the copyright holder, except for third-party components and materials governed by their respective licences.
+
+## 2. Permitted Access and Evaluation
+
+This repository is publicly accessible for viewing and evaluation purposes.
+
+Permission is granted to:
+- View and study the source code.
+- Evaluate the project for academic and educational purposes.
+- Review the project for recruitment, technical assessment, and portfolio evaluation.
+- Use the project as a reference for personal learning without commercial exploitation.
+
+These permissions do not transfer ownership or grant commercial usage rights.
+
+## 3. Restrictions
+
+Without prior written permission from the copyright holder, no individual or organisation may:
+
+- Use Vectrix or its original source code for commercial purposes.
+- Incorporate Vectrix into commercial software, products, or services.
+- Sell, sublicense, commercially deploy, or redistribute Vectrix.
+- Publish or distribute modified or derivative versions of Vectrix.
+- Integrate Vectrix into OEM, automotive supplier, enterprise, or customer-facing solutions.
+- Claim ownership of the original Vectrix project or its proprietary components.
+
+## 4. Commercial Licensing
+
+Commercial use, deployment, integration, customisation, redistribution, and enterprise licensing require a separate written agreement with the copyright holder.
+
+Licensing fees, permitted usage, scope, duration, support, and other commercial terms will be agreed upon separately.
+
+Organisations interested in commercial licensing, OEM integration, partnerships, or authorised use are welcome to contact the copyright holder.
+
+## 5. Third-Party Components
+
+Third-party libraries, frameworks, dependencies, datasets, and external materials included or used by Vectrix remain subject to their respective licences and ownership terms.
+
+This licence does not override third-party licence obligations.
+
+## 6. Disclaimer
+
+Vectrix is an independent educational and engineering prototype provided "AS IS", without warranties of any kind.
+
+It is not represented as a certified automotive cybersecurity product, a safety validation system, or a production-ready intrusion detection solution.
+
+## 7. Rights Reserved
+
+All rights not expressly granted under this licence are reserved by the copyright holder.
+
+**Commercial Licensing and Enquiries:**  
+Contact: [YOUR PROFESSIONAL EMAIL]
+
+**Copyright © 2026 Aryan Kumbhare. All Rights Reserved.**
