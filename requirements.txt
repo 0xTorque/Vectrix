@@ -1,0 +1,4 @@
+Python (Latest Version)
+Numpy
+Pandas
+Streamlit
